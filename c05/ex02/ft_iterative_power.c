@@ -1,0 +1,21 @@
+int	ft_recursive_power(int nb, int power)
+{
+	int		result;
+
+	result = 1;
+	while (power > 0)
+	{
+		result *= nb;
+		power--;
+	}
+	return (result);
+}
+
+// #include <stdio.h>
+// int main(void)
+// {
+// 	int	n = 2;
+// 	int	power = 10;
+// 	printf("%d^%d = %d", n, power, ft_recursive_power(n, power));
+// 	return (0);
+// }
