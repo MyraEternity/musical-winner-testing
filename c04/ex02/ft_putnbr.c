@@ -13,7 +13,7 @@ int	numlen(int nb)
 	return (len);
 }
 
-int		ft_pow(int x, int y)
+int	ft_pow(int x, int y)
 {
 	int		result;
 
@@ -25,6 +25,7 @@ int		ft_pow(int x, int y)
 	}
 	return (result);
 }
+
 void	ft_putnbr(int nb)
 {
 	char	c;
@@ -32,7 +33,6 @@ void	ft_putnbr(int nb)
 	int		len;
 
 	len = numlen(nb);
-	// printf("Len of %d: %d\n", nb, len);
 	sign = 1;
 	if (nb < 0)
 	{
@@ -47,9 +47,7 @@ void	ft_putnbr(int nb)
 			c += '0';
 		}
 		else if (sign == 1)
-		{
 			c = nb / ft_pow(10, len - 1) % 10 + '0';
-		}
 		write(1, &c, 1);
 		len--;
 	}
